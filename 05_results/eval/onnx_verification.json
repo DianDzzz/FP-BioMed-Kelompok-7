@@ -1,0 +1,22 @@
+{
+  "test_fusion_real": {
+    "n_samples": 1785,
+    "max_abs_diff_logits": 7.152557373046875e-07,
+    "mean_abs_diff_logits": 1.1710481118143434e-07,
+    "max_abs_diff_probs": 2.682209014892578e-07,
+    "pred_agreement_pct": 100.0,
+    "allclose_atol_1e-4": true
+  },
+  "test_ecg_only_gated": {
+    "n_samples": 1785,
+    "max_abs_diff_logits": 7.748603820800781e-07,
+    "mean_abs_diff_logits": 5.213580323015776e-08,
+    "max_abs_diff_probs": 2.2351741790771484e-07,
+    "pred_agreement_pct": 100.0,
+    "allclose_atol_1e-4": true
+  },
+  "file_size_kb": {
+    "pytorch_pth": 686.68,
+    "onnx": 675.08
+  }
+}

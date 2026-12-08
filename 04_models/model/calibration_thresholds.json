@@ -1,0 +1,139 @@
+{
+  "seed": 17081945,
+  "pos_weight": 2.0,
+  "dual_branch_fusion": {
+    "name": "dual_branch_fusion",
+    "val_auroc": 0.8679,
+    "val_auprc": 0.5171,
+    "calibration": {
+      "temperature": 1.165484,
+      "nll_before": 0.336884,
+      "nll_after": 0.333701,
+      "ece_before": 0.037846,
+      "ece_after": 0.031431,
+      "brier_before": 0.108445,
+      "brier_after": 0.107305
+    },
+    "thresholds": {
+      "default": 0.5,
+      "raw_youden": 0.1389,
+      "raw_max_f1": 0.2101,
+      "calibrated_youden": 0.1729,
+      "calibrated_max_f1": 0.243
+    },
+    "val_metrics_raw_0.5": {
+      "acc": 0.8329,
+      "sen": 0.3628,
+      "spec": 0.9384,
+      "f1": 0.4432
+    },
+    "val_metrics_cal_0.5": {
+      "acc": 0.8329,
+      "sen": 0.3628,
+      "spec": 0.9384,
+      "f1": 0.4432
+    },
+    "val_metrics_cal_youden": {
+      "acc": 0.7867,
+      "sen": 0.8517,
+      "spec": 0.7721,
+      "f1": 0.5941
+    },
+    "val_metrics_cal_f1": {
+      "acc": 0.8168,
+      "sen": 0.776,
+      "spec": 0.8259,
+      "f1": 0.6082
+    }
+  },
+  "dual_branch_ecgonly_gated": {
+    "name": "dual_branch_ecgonly_gated",
+    "val_auroc": 0.7036,
+    "val_auprc": 0.33,
+    "calibration": {
+      "temperature": 1.181056,
+      "nll_before": 0.458414,
+      "nll_after": 0.454161,
+      "ece_before": 0.057647,
+      "ece_after": 0.052477,
+      "brier_before": 0.146325,
+      "brier_after": 0.145525
+    },
+    "thresholds": {
+      "default": 0.5,
+      "raw_youden": 0.1293,
+      "raw_max_f1": 0.2542,
+      "calibrated_youden": 0.1659,
+      "calibrated_max_f1": 0.2867
+    },
+    "val_metrics_raw_0.5": {
+      "acc": 0.7954,
+      "sen": 0.2461,
+      "spec": 0.9186,
+      "f1": 0.3059
+    },
+    "val_metrics_cal_0.5": {
+      "acc": 0.7954,
+      "sen": 0.2461,
+      "spec": 0.9186,
+      "f1": 0.3059
+    },
+    "val_metrics_cal_youden": {
+      "acc": 0.5775,
+      "sen": 0.7823,
+      "spec": 0.5315,
+      "f1": 0.4042
+    },
+    "val_metrics_cal_f1": {
+      "acc": 0.7295,
+      "sen": 0.5174,
+      "spec": 0.7771,
+      "f1": 0.4121
+    }
+  },
+  "ecg_only_baseline": {
+    "name": "ecg_only_baseline",
+    "val_auroc": 0.6973,
+    "val_auprc": 0.3155,
+    "calibration": {
+      "temperature": 1.281868,
+      "nll_before": 0.471896,
+      "nll_after": 0.462091,
+      "ece_before": 0.071156,
+      "ece_after": 0.062703,
+      "brier_before": 0.15065,
+      "brier_after": 0.148633
+    },
+    "thresholds": {
+      "default": 0.5,
+      "raw_youden": 0.1274,
+      "raw_max_f1": 0.1274,
+      "calibrated_youden": 0.1823,
+      "calibrated_max_f1": 0.1823
+    },
+    "val_metrics_raw_0.5": {
+      "acc": 0.7838,
+      "sen": 0.2871,
+      "spec": 0.8953,
+      "f1": 0.3273
+    },
+    "val_metrics_cal_0.5": {
+      "acc": 0.7838,
+      "sen": 0.2871,
+      "spec": 0.8953,
+      "f1": 0.3273
+    },
+    "val_metrics_cal_youden": {
+      "acc": 0.604,
+      "sen": 0.7508,
+      "spec": 0.5711,
+      "f1": 0.41
+    },
+    "val_metrics_cal_f1": {
+      "acc": 0.604,
+      "sen": 0.7508,
+      "spec": 0.5711,
+      "f1": 0.41
+    }
+  }
+}

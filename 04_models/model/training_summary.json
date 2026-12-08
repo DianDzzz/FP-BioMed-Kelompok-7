@@ -1,0 +1,128 @@
+{
+  "seed": 17081945,
+  "pos_weight": 2.0,
+  "prune_amount": 0.3,
+  "fusion_best_epoch": 16,
+  "ecg_only_best_epoch": 8,
+  "variants": [
+    {
+      "model": "DualBranch (Fusion)",
+      "variant": "FP32 Baseline",
+      "file": "best_dual_branch_model.pth",
+      "size_kb": 753.6,
+      "sparsity_pct": 0.0,
+      "val_auroc": 0.8679,
+      "val_auprc": 0.5171,
+      "val_ecgonly_auroc": 0.7036
+    },
+    {
+      "model": "DualBranch (Fusion)",
+      "variant": "Pruned+FT FP32",
+      "file": "dual_branch_pruned_ft.pth",
+      "size_kb": 753.5,
+      "sparsity_pct": 30.0,
+      "val_auroc": 0.8605,
+      "val_auprc": 0.5076,
+      "val_ecgonly_auroc": 0.6865
+    },
+    {
+      "model": "DualBranch (Fusion)",
+      "variant": "PyTorch INT8",
+      "file": "dual_branch_int8_dynamic.pt",
+      "size_kb": 281.9,
+      "sparsity_pct": 30.0,
+      "val_auroc": 0.8605,
+      "val_auprc": 0.5077,
+      "val_ecgonly_auroc": 0.6864
+    },
+    {
+      "model": "DualBranch (Fusion)",
+      "variant": "TFLite FP32",
+      "file": "dual_branch_fp32.tflite",
+      "size_kb": 1189.2,
+      "sparsity_pct": 30.0,
+      "val_auroc": 0.8605,
+      "val_auprc": 0.5076,
+      "val_ecgonly_auroc": NaN
+    },
+    {
+      "model": "DualBranch (Fusion)",
+      "variant": "TFLite INT8",
+      "file": "dual_branch_int8.tflite",
+      "size_kb": 676.8,
+      "sparsity_pct": 30.0,
+      "val_auroc": 0.8606,
+      "val_auprc": 0.5077,
+      "val_ecgonly_auroc": 0.6867
+    },
+    {
+      "model": "EcgOnly Baseline",
+      "variant": "FP32 Baseline",
+      "file": "best_ecg_only_model.pth",
+      "size_kb": 377.0,
+      "sparsity_pct": 0.0,
+      "val_auroc": 0.6973,
+      "val_auprc": 0.3155,
+      "val_ecgonly_auroc": 0.6973
+    },
+    {
+      "model": "EcgOnly Baseline",
+      "variant": "Pruned+FT FP32",
+      "file": "ecg_only_pruned_ft.pth",
+      "size_kb": 376.9,
+      "sparsity_pct": 30.0,
+      "val_auroc": 0.702,
+      "val_auprc": 0.3158,
+      "val_ecgonly_auroc": 0.702
+    },
+    {
+      "model": "EcgOnly Baseline",
+      "variant": "PyTorch INT8",
+      "file": "ecg_only_int8_dynamic.pt",
+      "size_kb": 143.3,
+      "sparsity_pct": 30.0,
+      "val_auroc": 0.702,
+      "val_auprc": 0.3156,
+      "val_ecgonly_auroc": 0.702
+    },
+    {
+      "model": "EcgOnly Baseline",
+      "variant": "TFLite FP32",
+      "file": "ecg_only_fp32.tflite",
+      "size_kb": 737.2,
+      "sparsity_pct": 30.0,
+      "val_auroc": 0.702,
+      "val_auprc": 0.3158,
+      "val_ecgonly_auroc": 0.702
+    },
+    {
+      "model": "EcgOnly Baseline",
+      "variant": "TFLite INT8",
+      "file": "ecg_only_int8.tflite",
+      "size_kb": 481.8,
+      "sparsity_pct": 30.0,
+      "val_auroc": 0.702,
+      "val_auprc": 0.3156,
+      "val_ecgonly_auroc": 0.702
+    }
+  ],
+  "onnx": {},
+  "exported_files": [
+    "best_dual_branch_model.pth",
+    "best_ecg_only_model.pth",
+    "calibration_thresholds.json",
+    "dual_branch_fp32.pt",
+    "dual_branch_fp32.tflite",
+    "dual_branch_int8.tflite",
+    "dual_branch_int8_dynamic.pt",
+    "dual_branch_pruned_ft.pt",
+    "dual_branch_pruned_ft.pth",
+    "ecg_only_fp32.pt",
+    "ecg_only_fp32.tflite",
+    "ecg_only_int8.tflite",
+    "ecg_only_int8_dynamic.pt",
+    "ecg_only_pruned_ft.pt",
+    "ecg_only_pruned_ft.pth",
+    "training_summary.json"
+  ]
+}

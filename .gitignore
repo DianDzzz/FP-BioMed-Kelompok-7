@@ -1,0 +1,9 @@
+01_data/raw/
+01_data/processed/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.vscode/
+.env
+*.pyc

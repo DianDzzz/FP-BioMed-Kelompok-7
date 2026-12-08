@@ -1,0 +1,73 @@
+{
+  "experiment": "E1",
+  "owner_train": "Awi",
+  "owner_eval": "Farhan",
+  "seed": 17081945,
+  "split": "01_data/processed/v1",
+  "pos_weight": 3.3407,
+  "spo2_dropout": 0.3,
+  "checkpoints_dir": "/content/drive/MyDrive/FP_BioMed_Kelompok-7/04_models/experiments/E1",
+  "models": {
+    "lightweight": {
+      "class": "DualBranchCnnLstm",
+      "module": "03_src/model.py",
+      "pth": "e1_lightweight_dualbranch.pth",
+      "onnx": {
+        "file": "e1_lightweight_dualbranch.onnx",
+        "size_kb": 739.7,
+        "val_max_abs_diff": 4.76837158203125e-07
+      }
+    },
+    "zhang2025_baseline": {
+      "class": "Zhang2025RefModel",
+      "module": "03_src/experiment_models.py",
+      "pth": "e1_zhang2025_baseline.pth",
+      "onnx": {
+        "file": "e1_zhang2025_baseline.onnx",
+        "size_kb": 13160.6,
+        "val_max_abs_diff": 1.1920928955078125e-06
+      }
+    }
+  },
+  "calibration_file": "e1_calibration_thresholds.json",
+  "validation_summary": [
+    {
+      "model": "DualBranchCnnLstm (Ours)",
+      "checkpoint": "e1_lightweight_dualbranch.pth",
+      "params": 188196,
+      "size_kb": 751.5,
+      "macs_per_epoch": 6570560,
+      "best_epoch": 3,
+      "mean_epoch_sec": 2.65,
+      "total_train_sec": 29.29,
+      "val_auroc": 0.8604,
+      "val_auprc": 0.5308,
+      "val_acc_thr05": 0.811,
+      "val_sen_thr05": 0.7413,
+      "val_spec_thr05": 0.8266,
+      "val_f1_thr05": 0.5897,
+      "val_f1_cal_youden": 0.5726,
+      "val_ece_after": 0.127851,
+      "val_ecgonly_auroc": 0.6908
+    },
+    {
+      "model": "Zhang2025RefModel (Baseline)",
+      "checkpoint": "e1_zhang2025_baseline.pth",
+      "params": 3300788,
+      "size_kb": 12956.0,
+      "macs_per_epoch": 132479360,
+      "best_epoch": 10,
+      "mean_epoch_sec": 5.92,
+      "total_train_sec": 106.97,
+      "val_auroc": 0.8696,
+      "val_auprc": 0.5373,
+      "val_acc_thr05": 0.8353,
+      "val_sen_thr05": 0.6782,
+      "val_spec_thr05": 0.8705,
+      "val_f1_thr05": 0.6014,
+      "val_f1_cal_youden": 0.5905,
+      "val_ece_after": 0.052008,
+      "val_ecgonly_auroc": 0.717
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+varian,profil,core_efektif,ukuran_MB,param,MACs,lat_median_ms,lat_p95_ms,rasio_waktu_nyata,RAM_total_MB,RAM_model_MB,anggaran_MB,lulus_total
+FP32,wearable,1,0.702,171234,6554112,2.812,3.548,4.686282499809143e-05,239.8,11.7,256,True
+FP32,raspberry_pi,2,0.702,171234,6554112,2.449,10.527,4.081919999710711e-05,239.9,11.6,1024,True
+FP32,hp_lowend,2,0.702,171234,6554112,2.368,2.729,3.9459550002144776e-05,240.0,11.9,2048,True

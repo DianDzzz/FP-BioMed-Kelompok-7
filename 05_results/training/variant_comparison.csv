@@ -1,0 +1,11 @@
+model,variant,file,size_kb,sparsity_pct,val_auroc,val_auprc,val_ecgonly_auroc
+DualBranch (Fusion),FP32 Baseline,best_dual_branch_model.pth,753.6,0.0,0.8679,0.5171,0.7036
+DualBranch (Fusion),Pruned+FT FP32,dual_branch_pruned_ft.pth,753.5,30.0,0.8605,0.5076,0.6865
+DualBranch (Fusion),PyTorch INT8,dual_branch_int8_dynamic.pt,281.9,30.0,0.8605,0.5077,0.6864
+DualBranch (Fusion),TFLite FP32,dual_branch_fp32.tflite,1189.2,30.0,0.8605,0.5076,
+DualBranch (Fusion),TFLite INT8,dual_branch_int8.tflite,676.8,30.0,0.8606,0.5077,0.6867
+EcgOnly Baseline,FP32 Baseline,best_ecg_only_model.pth,377.0,0.0,0.6973,0.3155,0.6973
+EcgOnly Baseline,Pruned+FT FP32,ecg_only_pruned_ft.pth,376.9,30.0,0.702,0.3158,0.702
+EcgOnly Baseline,PyTorch INT8,ecg_only_int8_dynamic.pt,143.3,30.0,0.702,0.3156,0.702
+EcgOnly Baseline,TFLite FP32,ecg_only_fp32.tflite,737.2,30.0,0.702,0.3158,0.702
+EcgOnly Baseline,TFLite INT8,ecg_only_int8.tflite,481.8,30.0,0.702,0.3156,0.702
