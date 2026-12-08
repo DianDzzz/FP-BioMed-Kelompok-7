@@ -1,0 +1,4 @@
+modality,params,macs,best_epoch,val_auroc,val_auprc,val_f1_thr05,val_f1_cal_youden,temp,val_ece_after
+RR Only,93986,5254272,6,0.6705,0.3302,0.3882,0.3936,1.257758,0.174653
+SpO2 Only,93890,1316416,8,0.8732,0.5318,0.5603,0.5924,0.719718,0.099487
+RR + SpO2 (Fusion),188196,6570560,1,0.8335,0.5142,0.4875,0.5531,0.747611,0.032491

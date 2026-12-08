@@ -1,0 +1,5 @@
+fusion,params,macs,val_auroc,val_auprc,val_f1_05,val_f1_cal_youden,val_ecgonly_auroc
+Early Concatenation,160354,8779904,0.8492,0.5358,0.5763,0.6066,0.6719
+Feature-Level (Ours),188196,6570560,0.8631,0.5243,0.5769,0.5931,0.6819
+Late Prob Avg (0.5/0.5),187876,6570688,0.8624,0.524,0.5623,0.5824,0.6705
+Late Prob Avg (Val-Tuned w=0.70),187876,6570688,0.8764,0.538,0.5919,0.6117,0.6705
