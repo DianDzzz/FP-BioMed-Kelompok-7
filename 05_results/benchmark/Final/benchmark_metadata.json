@@ -1,0 +1,318 @@
+{
+  "timestamp": "2026-12-08T06:14:53.817725",
+  "seed": 17081945,
+  "n_warmup": 30,
+  "n_epoch": 500,
+  "n_round": 3,
+  "ort_version": "1.32.0",
+  "host_cpu_count": 12,
+  "host_cores": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "host_ram_gb": 83.47,
+  "models": {
+    "E1_Ref_Baseline": "/content/drive/MyDrive/Biomedik/FP_BioMed_Kelompok-7/04_models/experiments/E1/e1_zhang2025_baseline.onnx",
+    "Ours_Lightweight_FP32": "/content/drive/MyDrive/Biomedik/FP_BioMed_Kelompok-7/04_models/experiments/E1/e1_lightweight_dualbranch.onnx",
+    "Ours_INT8": "/content/drive/MyDrive/Biomedik/FP_BioMed_Kelompok-7/04_models/experiments/E5/e5_lightweight_int8.onnx",
+    "Ours_Pruned30_FP32": "/content/drive/MyDrive/Biomedik/FP_BioMed_Kelompok-7/04_models/experiments/E5/e5_lightweight_pruned30_ft.onnx",
+    "Ours_Pruned30_INT8": "/content/drive/MyDrive/Biomedik/FP_BioMed_Kelompok-7/04_models/experiments/E5/e5_lightweight_pruned30_int8.onnx",
+    "Ours_Pruned50_FP32": "/content/drive/MyDrive/Biomedik/FP_BioMed_Kelompok-7/04_models/experiments/E5/e5_lightweight_pruned50_ft.onnx",
+    "Ours_Pruned50_INT8": "/content/drive/MyDrive/Biomedik/FP_BioMed_Kelompok-7/04_models/experiments/E5/e5_lightweight_pruned50_int8.onnx"
+  },
+  "profiles": {
+    "wearable": {
+      "cores": 1,
+      "ram_mb": 256
+    },
+    "raspberry_pi": {
+      "cores": 4,
+      "ram_mb": 1024
+    },
+    "hp_lowend": {
+      "cores": 2,
+      "ram_mb": 2048
+    }
+  },
+  "latency_rounds": {
+    "E1_Ref_Baseline__wearable": {
+      "median_rounds_ms": [
+        6.5252,
+        6.5715,
+        6.58
+      ],
+      "p95_rounds_ms": [
+        6.8761,
+        7.114,
+        6.957
+      ]
+    },
+    "E1_Ref_Baseline__raspberry_pi": {
+      "median_rounds_ms": [
+        5.4632,
+        5.4295,
+        5.4269
+      ],
+      "p95_rounds_ms": [
+        6.2356,
+        7.6618,
+        6.0413
+      ]
+    },
+    "E1_Ref_Baseline__hp_lowend": {
+      "median_rounds_ms": [
+        5.9285,
+        5.8753,
+        5.8707
+      ],
+      "p95_rounds_ms": [
+        6.4866,
+        6.1711,
+        6.0504
+      ]
+    },
+    "Ours_Lightweight_FP32__wearable": {
+      "median_rounds_ms": [
+        0.535,
+        0.5392,
+        0.538
+      ],
+      "p95_rounds_ms": [
+        0.5903,
+        0.8588,
+        0.5915
+      ]
+    },
+    "Ours_Lightweight_FP32__raspberry_pi": {
+      "median_rounds_ms": [
+        0.5217,
+        0.5215,
+        0.5305
+      ],
+      "p95_rounds_ms": [
+        0.5842,
+        0.5547,
+        0.5874
+      ]
+    },
+    "Ours_Lightweight_FP32__hp_lowend": {
+      "median_rounds_ms": [
+        0.5248,
+        0.5186,
+        0.5196
+      ],
+      "p95_rounds_ms": [
+        0.5546,
+        0.8075,
+        0.5395
+      ]
+    },
+    "Ours_INT8__wearable": {
+      "median_rounds_ms": [
+        0.8397,
+        0.8377,
+        0.8361
+      ],
+      "p95_rounds_ms": [
+        0.8802,
+        0.8854,
+        0.8905
+      ]
+    },
+    "Ours_INT8__raspberry_pi": {
+      "median_rounds_ms": [
+        0.652,
+        0.6681,
+        0.6436
+      ],
+      "p95_rounds_ms": [
+        0.721,
+        0.8438,
+        0.682
+      ]
+    },
+    "Ours_INT8__hp_lowend": {
+      "median_rounds_ms": [
+        0.6969,
+        0.6935,
+        0.7072
+      ],
+      "p95_rounds_ms": [
+        0.7302,
+        0.7219,
+        0.7873
+      ]
+    },
+    "Ours_Pruned30_FP32__wearable": {
+      "median_rounds_ms": [
+        0.5317,
+        0.5352,
+        0.5351
+      ],
+      "p95_rounds_ms": [
+        0.5752,
+        0.5695,
+        0.5687
+      ]
+    },
+    "Ours_Pruned30_FP32__raspberry_pi": {
+      "median_rounds_ms": [
+        0.5157,
+        0.5451,
+        0.5193
+      ],
+      "p95_rounds_ms": [
+        0.593,
+        0.7817,
+        0.5558
+      ]
+    },
+    "Ours_Pruned30_FP32__hp_lowend": {
+      "median_rounds_ms": [
+        0.5198,
+        0.5243,
+        0.5206
+      ],
+      "p95_rounds_ms": [
+        0.5415,
+        0.563,
+        0.5507
+      ]
+    },
+    "Ours_Pruned30_INT8__wearable": {
+      "median_rounds_ms": [
+        0.8358,
+        0.83,
+        0.8418
+      ],
+      "p95_rounds_ms": [
+        0.8556,
+        0.8767,
+        0.9006
+      ]
+    },
+    "Ours_Pruned30_INT8__raspberry_pi": {
+      "median_rounds_ms": [
+        0.6399,
+        0.6679,
+        0.6426
+      ],
+      "p95_rounds_ms": [
+        0.6747,
+        0.8476,
+        0.6788
+      ]
+    },
+    "Ours_Pruned30_INT8__hp_lowend": {
+      "median_rounds_ms": [
+        0.6961,
+        0.6936,
+        0.7076
+      ],
+      "p95_rounds_ms": [
+        0.7325,
+        0.7449,
+        0.7473
+      ]
+    },
+    "Ours_Pruned50_FP32__wearable": {
+      "median_rounds_ms": [
+        0.5328,
+        0.5379,
+        0.5385
+      ],
+      "p95_rounds_ms": [
+        0.5503,
+        0.5585,
+        0.5853
+      ]
+    },
+    "Ours_Pruned50_FP32__raspberry_pi": {
+      "median_rounds_ms": [
+        0.5164,
+        0.5242,
+        0.5177
+      ],
+      "p95_rounds_ms": [
+        0.5415,
+        0.8029,
+        0.5497
+      ]
+    },
+    "Ours_Pruned50_FP32__hp_lowend": {
+      "median_rounds_ms": [
+        0.5258,
+        0.5244,
+        0.5213
+      ],
+      "p95_rounds_ms": [
+        0.585,
+        0.5673,
+        0.5517
+      ]
+    },
+    "Ours_Pruned50_INT8__wearable": {
+      "median_rounds_ms": [
+        0.8418,
+        0.843,
+        0.8444
+      ],
+      "p95_rounds_ms": [
+        0.8864,
+        0.901,
+        0.9113
+      ]
+    },
+    "Ours_Pruned50_INT8__raspberry_pi": {
+      "median_rounds_ms": [
+        0.6497,
+        0.6411,
+        0.6396
+      ],
+      "p95_rounds_ms": [
+        0.7125,
+        0.664,
+        0.6768
+      ]
+    },
+    "Ours_Pruned50_INT8__hp_lowend": {
+      "median_rounds_ms": [
+        0.7039,
+        0.7013,
+        0.6978
+      ],
+      "p95_rounds_ms": [
+        1.2781,
+        0.7455,
+        0.7372
+      ]
+    }
+  },
+  "ram_baselines": {
+    "wearable": {
+      "rss_ort_mb": 47.61,
+      "rss_loaded_mb": 57.79,
+      "peak_hwm_mb": 64.17
+    },
+    "raspberry_pi": {
+      "rss_ort_mb": 47.64,
+      "rss_loaded_mb": 58.06,
+      "peak_hwm_mb": 64.5
+    },
+    "hp_lowend": {
+      "rss_ort_mb": 47.87,
+      "rss_loaded_mb": 58.24,
+      "peak_hwm_mb": 64.59
+    }
+  }
+}
