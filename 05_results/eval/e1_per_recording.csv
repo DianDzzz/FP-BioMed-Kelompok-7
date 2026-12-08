@@ -1,0 +1,11 @@
+experiment,model_id,variant,split,threshold_mode,threshold,n_records,osa_acc,osa_sen,osa_spec,osa_f1,osa_auc,severity_4class_acc,mae_ahi,ba_mean_diff,ba_loa_low,ba_loa_high,ba_pct_within
+E1,e1_lightweight_dualbranch,FP32 PyTorch,test,default_0.5,0.5,6,1.0,1.0,1.0,1.0,1.0,0.6667,7.66,-4.48,-21.27,12.31,100.0
+E1,e1_lightweight_dualbranch,FP32 PyTorch,test,cal_val_youden,0.3314,6,1.0,1.0,1.0,1.0,1.0,0.6667,11.08,-10.0,-31.44,11.44,100.0
+E1,e1_lightweight_dualbranch,FP32 PyTorch,test,cal_val_f1,0.501,6,1.0,1.0,1.0,1.0,1.0,0.6667,7.63,-4.45,-21.18,12.27,100.0
+E1,e1_lightweight_dualbranch,FP32 PyTorch,external_apneaecg_spo2,default_0.5,0.5,8,0.5,1.0,0.0,0.6667,0.875,0.375,19.37,-19.37,-52.67,13.92,100.0
+E1,e1_lightweight_dualbranch,FP32 PyTorch,external_apneaecg_spo2,cal_val_youden,0.3314,8,0.5,1.0,0.0,0.6667,0.6562,0.375,26.78,-26.78,-69.3,15.74,100.0
+E1,e1_zhang2025_baseline,FP32 PyTorch,test,default_0.5,0.5,6,1.0,1.0,1.0,1.0,1.0,0.8333,7.86,-3.87,-23.18,15.44,100.0
+E1,e1_zhang2025_baseline,FP32 PyTorch,test,cal_val_youden,0.2308,6,1.0,1.0,1.0,1.0,1.0,0.6667,12.17,-12.17,-37.02,12.68,100.0
+E1,e1_zhang2025_baseline,FP32 PyTorch,test,cal_val_f1,0.3899,6,1.0,1.0,1.0,1.0,1.0,0.6667,9.9,-7.93,-29.21,13.34,100.0
+E1,e1_zhang2025_baseline,FP32 PyTorch,external_apneaecg_spo2,default_0.5,0.5,8,0.625,1.0,0.25,0.7273,1.0,0.5,10.13,-10.13,-29.08,8.81,87.5
+E1,e1_zhang2025_baseline,FP32 PyTorch,external_apneaecg_spo2,cal_val_youden,0.2308,8,0.5,1.0,0.0,0.6667,1.0,0.375,17.13,-17.13,-45.74,11.48,100.0
