@@ -1,16 +1,22 @@
 {
-  "timestamp": "2026-12-08T11:17:26.586667",
+  "timestamp": "2026-12-08T11:51:12.920829",
   "seed": 17081945,
   "n_warmup": 30,
   "n_epoch": 500,
   "n_round": 3,
   "ort_version": "1.32.0",
-  "host_cpu_count": 2,
+  "host_cpu_count": 8,
   "host_cores": [
     0,
-    1
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
   ],
-  "host_ram_gb": 12.67,
+  "host_ram_gb": 50.99,
   "models": {
     "E1_Ref_Baseline": "/content/drive/MyDrive/Biomedik/FP_BioMed_Kelompok-7/04_models/experiments/E1/e1_zhang2025_baseline.onnx",
     "Ours_Lightweight_FP32": "/content/drive/MyDrive/Biomedik/FP_BioMed_Kelompok-7/04_models/experiments/E1/e1_lightweight_dualbranch.onnx",
@@ -37,272 +43,272 @@
   "latency_rounds": {
     "E1_Ref_Baseline__wearable": {
       "median_rounds_ms": [
-        7.8075,
-        7.9105,
-        7.7119
+        6.3314,
+        6.4055,
+        6.4279
       ],
       "p95_rounds_ms": [
-        9.8933,
-        12.7944,
-        9.8297
+        7.4412,
+        7.0404,
+        7.7473
       ]
     },
     "E1_Ref_Baseline__raspberry_pi": {
       "median_rounds_ms": [
-        9.2937,
-        9.1012,
-        14.4868
+        6.2693,
+        6.5994,
+        6.4117
       ],
       "p95_rounds_ms": [
-        24.5402,
-        12.3203,
-        27.1642
+        6.9674,
+        7.6963,
+        7.2516
       ]
     },
     "E1_Ref_Baseline__hp_lowend": {
       "median_rounds_ms": [
-        9.1078,
-        9.1316,
-        9.0092
+        6.5889,
+        6.7558,
+        6.7139
       ],
       "p95_rounds_ms": [
-        26.7527,
-        26.3235,
-        13.3093
+        7.5211,
+        7.5693,
+        8.3219
       ]
     },
     "Ours_Lightweight_FP32__wearable": {
       "median_rounds_ms": [
-        0.6248,
-        0.6274,
-        0.63
+        0.378,
+        0.3804,
+        0.3787
       ],
       "p95_rounds_ms": [
-        0.7283,
-        0.8928,
-        1.0103
+        0.4204,
+        0.4298,
+        0.431
       ]
     },
     "Ours_Lightweight_FP32__raspberry_pi": {
       "median_rounds_ms": [
-        0.8019,
-        0.8047,
-        0.7932
+        0.4531,
+        0.4594,
+        0.4442
       ],
       "p95_rounds_ms": [
-        1.2848,
-        1.0423,
-        0.8408
+        0.5871,
+        0.6081,
+        0.481
       ]
     },
     "Ours_Lightweight_FP32__hp_lowend": {
       "median_rounds_ms": [
-        0.8057,
-        0.8061,
-        0.8018
+        0.4637,
+        0.4535,
+        0.4442
       ],
       "p95_rounds_ms": [
-        1.0696,
-        0.967,
-        0.8454
+        0.5071,
+        0.5927,
+        0.4993
       ]
     },
     "Ours_INT8__wearable": {
       "median_rounds_ms": [
-        1.0099,
-        1.012,
-        1.0046
+        0.4502,
+        0.4548,
+        0.4475
       ],
       "p95_rounds_ms": [
-        1.3617,
-        1.1611,
-        1.2581
+        0.4924,
+        0.4949,
+        0.4906
       ]
     },
     "Ours_INT8__raspberry_pi": {
       "median_rounds_ms": [
-        1.2985,
-        1.3032,
-        1.2996
+        0.4978,
+        0.5141,
+        0.487
       ],
       "p95_rounds_ms": [
-        1.682,
-        1.3864,
-        2.4789
+        0.55,
+        0.5847,
+        0.5324
       ]
     },
     "Ours_INT8__hp_lowend": {
       "median_rounds_ms": [
-        1.2954,
-        1.2997,
-        1.2976
+        0.5079,
+        0.5114,
+        0.4945
       ],
       "p95_rounds_ms": [
-        3.3622,
-        2.0795,
-        1.7819
+        0.5755,
+        0.5916,
+        0.5697
       ]
     },
     "Ours_Pruned30_FP32__wearable": {
       "median_rounds_ms": [
-        0.6169,
-        0.6252,
-        0.6203
+        0.3793,
+        0.3769,
+        0.3831
       ],
       "p95_rounds_ms": [
-        0.7156,
-        0.9959,
-        1.016
+        0.4196,
+        0.408,
+        0.437
       ]
     },
     "Ours_Pruned30_FP32__raspberry_pi": {
       "median_rounds_ms": [
-        0.7982,
-        0.8051,
-        0.8021
+        0.4625,
+        0.454,
+        0.4439
       ],
       "p95_rounds_ms": [
-        1.0556,
-        0.9323,
-        0.9346
+        0.5558,
+        0.5002,
+        0.483
       ]
     },
     "Ours_Pruned30_FP32__hp_lowend": {
       "median_rounds_ms": [
-        0.7902,
-        0.7993,
-        0.7948
+        0.4467,
+        0.4502,
+        0.4377
       ],
       "p95_rounds_ms": [
-        0.8916,
-        1.0241,
-        0.8572
+        0.4866,
+        0.5105,
+        0.4858
       ]
     },
     "Ours_Pruned30_INT8__wearable": {
       "median_rounds_ms": [
-        1.0121,
-        1.0108,
-        1.0147
+        0.4516,
+        0.4552,
+        0.4513
       ],
       "p95_rounds_ms": [
-        1.8153,
-        1.8201,
-        1.483
+        0.6739,
+        0.5148,
+        0.4986
       ]
     },
     "Ours_Pruned30_INT8__raspberry_pi": {
       "median_rounds_ms": [
-        1.2883,
-        1.2938,
-        1.2971
+        0.5397,
+        0.4854,
+        0.5129
       ],
       "p95_rounds_ms": [
-        1.3932,
-        1.6231,
-        1.4159
+        0.7233,
+        0.5778,
+        0.5845
       ]
     },
     "Ours_Pruned30_INT8__hp_lowend": {
       "median_rounds_ms": [
-        3.4242,
-        1.2913,
-        1.302
+        0.5069,
+        0.5261,
+        0.5054
       ],
       "p95_rounds_ms": [
-        5.2629,
-        1.6426,
-        1.9365
+        0.5816,
+        0.6324,
+        0.5719
       ]
     },
     "Ours_Pruned50_FP32__wearable": {
       "median_rounds_ms": [
-        0.9156,
-        0.9386,
-        0.6242
+        0.3901,
+        0.3825,
+        0.3778
       ],
       "p95_rounds_ms": [
-        0.9895,
-        1.0263,
-        0.8285
+        0.4813,
+        0.453,
+        0.4154
       ]
     },
     "Ours_Pruned50_FP32__raspberry_pi": {
       "median_rounds_ms": [
-        0.9038,
-        0.8111,
-        0.8003
+        0.4745,
+        0.4425,
+        0.4442
       ],
       "p95_rounds_ms": [
-        3.1834,
-        1.9145,
-        0.8722
+        0.5704,
+        0.49,
+        0.5155
       ]
     },
     "Ours_Pruned50_FP32__hp_lowend": {
       "median_rounds_ms": [
-        1.013,
-        0.957,
-        0.7972
+        0.4557,
+        0.4451,
+        0.4488
       ],
       "p95_rounds_ms": [
-        3.0678,
-        3.0783,
-        1.0421
+        0.5122,
+        0.4824,
+        0.5108
       ]
     },
     "Ours_Pruned50_INT8__wearable": {
       "median_rounds_ms": [
-        1.8472,
-        1.8489,
-        1.8486
+        0.4695,
+        0.4531,
+        0.4563
       ],
       "p95_rounds_ms": [
-        1.9453,
-        2.2456,
-        2.2362
+        0.6276,
+        0.5156,
+        0.5261
       ]
     },
     "Ours_Pruned50_INT8__raspberry_pi": {
       "median_rounds_ms": [
-        2.2862,
-        3.7932,
-        3.8251
+        0.5537,
+        0.5204,
+        0.4958
       ],
       "p95_rounds_ms": [
-        5.3329,
-        5.2922,
-        5.4052
+        0.8388,
+        0.6552,
+        0.5503
       ]
     },
     "Ours_Pruned50_INT8__hp_lowend": {
       "median_rounds_ms": [
-        1.2897,
-        3.833,
-        3.2362
+        0.5094,
+        0.5012,
+        0.4972
       ],
       "p95_rounds_ms": [
-        1.881,
-        5.4544,
-        5.2681
+        0.5711,
+        0.5494,
+        0.5537
       ]
     }
   },
   "ram_baselines": {
     "wearable": {
-      "rss_ort_mb": 47.69,
-      "rss_loaded_mb": 58.05,
-      "peak_hwm_mb": 64.35
+      "rss_ort_mb": 46.42,
+      "rss_loaded_mb": 57.75,
+      "peak_hwm_mb": 64.08
     },
     "raspberry_pi": {
-      "rss_ort_mb": 48.04,
-      "rss_loaded_mb": 58.52,
-      "peak_hwm_mb": 64.89
+      "rss_ort_mb": 46.43,
+      "rss_loaded_mb": 58.04,
+      "peak_hwm_mb": 64.3
     },
     "hp_lowend": {
-      "rss_ort_mb": 48.02,
-      "rss_loaded_mb": 58.51,
-      "peak_hwm_mb": 64.75
+      "rss_ort_mb": 46.4,
+      "rss_loaded_mb": 57.72,
+      "peak_hwm_mb": 64.19
     }
   }
 }
