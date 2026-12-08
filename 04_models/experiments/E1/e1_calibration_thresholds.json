@@ -10,108 +10,108 @@
       "checkpoint": "e1_lightweight_dualbranch.pth",
       "fusion": {
         "name": "e1_lightweight_fusion",
-        "val_auroc": 0.8604,
-        "val_auprc": 0.5308,
+        "val_auroc": 0.8688,
+        "val_auprc": 0.5434,
         "calibration": {
-          "temperature": 0.870701,
-          "nll_before": 0.410933,
-          "nll_after": 0.4084,
-          "ece_before": 0.137354,
-          "ece_after": 0.127851,
-          "brier_before": 0.132108,
-          "brier_after": 0.131869
+          "temperature": 0.936752,
+          "nll_before": 0.372342,
+          "nll_after": 0.371789,
+          "ece_before": 0.097321,
+          "ece_after": 0.09337,
+          "brier_before": 0.119508,
+          "brier_after": 0.119482
         },
         "thresholds": {
           "default": 0.5,
-          "raw_youden": 0.3518,
-          "raw_max_f1": 0.5009,
-          "calibrated_youden": 0.3314,
-          "calibrated_max_f1": 0.501
+          "raw_youden": 0.3534,
+          "raw_max_f1": 0.5288,
+          "calibrated_youden": 0.3442,
+          "calibrated_max_f1": 0.5307
         },
         "val_raw_thr05": {
-          "acc": 0.811,
-          "sen": 0.7413,
-          "spec": 0.8266,
-          "f1": 0.5897,
-          "auc": 0.8604,
-          "auprc": 0.5308
+          "acc": 0.8237,
+          "sen": 0.7256,
+          "spec": 0.8457,
+          "f1": 0.6013,
+          "auc": 0.8688,
+          "auprc": 0.5434
         },
         "val_cal_thr05": {
-          "acc": 0.811,
-          "sen": 0.7413,
-          "spec": 0.8266,
-          "f1": 0.5897,
-          "auc": 0.8604,
-          "auprc": 0.5308
+          "acc": 0.8237,
+          "sen": 0.7256,
+          "spec": 0.8457,
+          "f1": 0.6013,
+          "auc": 0.8688,
+          "auprc": 0.5434
         },
         "val_cal_youden": {
-          "acc": 0.7601,
-          "sen": 0.877,
-          "spec": 0.7339,
-          "f1": 0.5726,
-          "auc": 0.8604,
-          "auprc": 0.5308
+          "acc": 0.7902,
+          "sen": 0.8454,
+          "spec": 0.7778,
+          "f1": 0.5962,
+          "auc": 0.8688,
+          "auprc": 0.5434
         },
         "val_cal_f1": {
-          "acc": 0.8116,
-          "sen": 0.7413,
-          "spec": 0.8273,
-          "f1": 0.5905,
-          "auc": 0.8604,
-          "auprc": 0.5308
+          "acc": 0.8324,
+          "sen": 0.7161,
+          "spec": 0.8585,
+          "f1": 0.6102,
+          "auc": 0.8688,
+          "auprc": 0.5434
         }
       },
       "ecgonly_gated": {
         "name": "e1_lightweight_ecgonly",
-        "val_auroc": 0.6908,
-        "val_auprc": 0.3023,
+        "val_auroc": 0.7022,
+        "val_auprc": 0.3605,
         "calibration": {
-          "temperature": 0.909204,
-          "nll_before": 0.578697,
-          "nll_after": 0.577945,
-          "ece_before": 0.221788,
-          "ece_after": 0.215299,
-          "brier_before": 0.197534,
-          "brier_after": 0.197281
+          "temperature": 1.1023,
+          "nll_before": 0.510287,
+          "nll_after": 0.509151,
+          "ece_before": 0.138034,
+          "ece_after": 0.143086,
+          "brier_before": 0.16918,
+          "brier_after": 0.168992
         },
         "thresholds": {
           "default": 0.5,
-          "raw_youden": 0.4708,
-          "raw_max_f1": 0.4708,
-          "calibrated_youden": 0.4679,
-          "calibrated_max_f1": 0.4679
+          "raw_youden": 0.5287,
+          "raw_max_f1": 0.5287,
+          "calibrated_youden": 0.5261,
+          "calibrated_max_f1": 0.5261
         },
         "val_raw_thr05": {
-          "acc": 0.7243,
-          "sen": 0.4858,
-          "spec": 0.7778,
-          "f1": 0.3924,
-          "auc": 0.6908,
-          "auprc": 0.3023
+          "acc": 0.7549,
+          "sen": 0.4732,
+          "spec": 0.8181,
+          "f1": 0.4144,
+          "auc": 0.7022,
+          "auprc": 0.3605
         },
         "val_cal_thr05": {
-          "acc": 0.7243,
-          "sen": 0.4858,
-          "spec": 0.7778,
-          "f1": 0.3924,
-          "auc": 0.6908,
-          "auprc": 0.3023
+          "acc": 0.7549,
+          "sen": 0.4732,
+          "spec": 0.8181,
+          "f1": 0.4144,
+          "auc": 0.7022,
+          "auprc": 0.3605
         },
         "val_cal_youden": {
-          "acc": 0.7081,
-          "sen": 0.5457,
-          "spec": 0.7445,
-          "f1": 0.4066,
-          "auc": 0.6908,
-          "auprc": 0.3023
+          "acc": 0.7751,
+          "sen": 0.4606,
+          "spec": 0.8457,
+          "f1": 0.4288,
+          "auc": 0.7022,
+          "auprc": 0.3605
         },
         "val_cal_f1": {
-          "acc": 0.7081,
-          "sen": 0.5457,
-          "spec": 0.7445,
-          "f1": 0.4066,
-          "auc": 0.6908,
-          "auprc": 0.3023
+          "acc": 0.7751,
+          "sen": 0.4606,
+          "spec": 0.8457,
+          "f1": 0.4288,
+          "auc": 0.7022,
+          "auprc": 0.3605
         }
       }
     },
@@ -121,108 +121,108 @@
       "checkpoint": "e1_zhang2025_baseline.pth",
       "fusion": {
         "name": "e1_zhang2025_fusion",
-        "val_auroc": 0.8696,
-        "val_auprc": 0.5373,
+        "val_auroc": 0.8688,
+        "val_auprc": 0.5375,
         "calibration": {
-          "temperature": 0.97142,
-          "nll_before": 0.342122,
-          "nll_after": 0.342018,
-          "ece_before": 0.053681,
-          "ece_after": 0.052008,
-          "brier_before": 0.109661,
-          "brier_after": 0.10968
+          "temperature": 0.831279,
+          "nll_before": 0.358193,
+          "nll_after": 0.35387,
+          "ece_before": 0.077877,
+          "ece_after": 0.064587,
+          "brier_before": 0.112505,
+          "brier_after": 0.111807
         },
         "thresholds": {
           "default": 0.5,
-          "raw_youden": 0.237,
-          "raw_max_f1": 0.3929,
-          "calibrated_youden": 0.2308,
-          "calibrated_max_f1": 0.3899
+          "raw_youden": 0.3564,
+          "raw_max_f1": 0.3599,
+          "calibrated_youden": 0.3294,
+          "calibrated_max_f1": 0.3334
         },
         "val_raw_thr05": {
-          "acc": 0.8353,
-          "sen": 0.6782,
-          "spec": 0.8705,
-          "f1": 0.6014,
-          "auc": 0.8696,
-          "auprc": 0.5373
+          "acc": 0.8393,
+          "sen": 0.653,
+          "spec": 0.8811,
+          "f1": 0.5983,
+          "auc": 0.8688,
+          "auprc": 0.5375
         },
         "val_cal_thr05": {
-          "acc": 0.8353,
-          "sen": 0.6782,
-          "spec": 0.8705,
-          "f1": 0.6014,
-          "auc": 0.8696,
-          "auprc": 0.5373
+          "acc": 0.8393,
+          "sen": 0.653,
+          "spec": 0.8811,
+          "f1": 0.5983,
+          "auc": 0.8688,
+          "auprc": 0.5375
         },
         "val_cal_youden": {
-          "acc": 0.7763,
-          "sen": 0.8801,
-          "spec": 0.753,
-          "f1": 0.5905,
-          "auc": 0.8696,
-          "auprc": 0.5373
+          "acc": 0.8116,
+          "sen": 0.8202,
+          "spec": 0.8096,
+          "f1": 0.6147,
+          "auc": 0.8688,
+          "auprc": 0.5375
         },
         "val_cal_f1": {
-          "acc": 0.8156,
-          "sen": 0.7918,
-          "spec": 0.8209,
-          "f1": 0.6114,
-          "auc": 0.8696,
-          "auprc": 0.5373
+          "acc": 0.8133,
+          "sen": 0.817,
+          "spec": 0.8125,
+          "f1": 0.6159,
+          "auc": 0.8688,
+          "auprc": 0.5375
         }
       },
       "ecgonly_gated": {
         "name": "e1_zhang2025_ecgonly",
-        "val_auroc": 0.717,
-        "val_auprc": 0.333,
+        "val_auroc": 0.7114,
+        "val_auprc": 0.3091,
         "calibration": {
-          "temperature": 1.116755,
-          "nll_before": 0.511105,
-          "nll_after": 0.509808,
-          "ece_before": 0.150063,
-          "ece_after": 0.150502,
-          "brier_before": 0.170432,
-          "brier_after": 0.1704
+          "temperature": 1.189991,
+          "nll_before": 0.554101,
+          "nll_after": 0.550848,
+          "ece_before": 0.173565,
+          "ece_after": 0.187088,
+          "brier_before": 0.185307,
+          "brier_after": 0.185118
         },
         "thresholds": {
           "default": 0.5,
-          "raw_youden": 0.3437,
-          "raw_max_f1": 0.4818,
-          "calibrated_youden": 0.3591,
-          "calibrated_max_f1": 0.4837
+          "raw_youden": 0.3383,
+          "raw_max_f1": 0.3774,
+          "calibrated_youden": 0.3627,
+          "calibrated_max_f1": 0.3964
         },
         "val_raw_thr05": {
-          "acc": 0.7445,
-          "sen": 0.5174,
-          "spec": 0.7955,
-          "f1": 0.426,
-          "auc": 0.717,
-          "auprc": 0.333
+          "acc": 0.7347,
+          "sen": 0.5079,
+          "spec": 0.7856,
+          "f1": 0.4123,
+          "auc": 0.7114,
+          "auprc": 0.3091
         },
         "val_cal_thr05": {
-          "acc": 0.7445,
-          "sen": 0.5174,
-          "spec": 0.7955,
-          "f1": 0.426,
-          "auc": 0.717,
-          "auprc": 0.333
+          "acc": 0.7347,
+          "sen": 0.5079,
+          "spec": 0.7856,
+          "f1": 0.4123,
+          "auc": 0.7114,
+          "auprc": 0.3091
         },
         "val_cal_youden": {
-          "acc": 0.6387,
-          "sen": 0.7192,
-          "spec": 0.6207,
-          "f1": 0.4218,
-          "auc": 0.717,
-          "auprc": 0.333
+          "acc": 0.6191,
+          "sen": 0.7729,
+          "spec": 0.5846,
+          "f1": 0.4265,
+          "auc": 0.7114,
+          "auprc": 0.3091
         },
         "val_cal_f1": {
-          "acc": 0.7393,
-          "sen": 0.5521,
-          "spec": 0.7813,
-          "f1": 0.437,
-          "auc": 0.717,
-          "auprc": 0.333
+          "acc": 0.6532,
+          "sen": 0.7098,
+          "spec": 0.6405,
+          "f1": 0.4286,
+          "auc": 0.7114,
+          "auprc": 0.3091
         }
       }
     }
