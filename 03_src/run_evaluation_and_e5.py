@@ -11,9 +11,8 @@ Menjalankan:
   3. Eksperimen E5 (Pruning 30%/50% + Fine-Tuning, PyTorch INT8 Dynamic, ONNX FP32 & ONNX INT8
      Dynamic) pada model final E1 (`e1_lightweight_dualbranch`) + evaluasi varian kompresi
      yang sudah dibuat di `04_models/model/`.
-  4. Auto-discovery eksperimen E2, E3, E4 di `04_models/experiments/{E2,E3,E4}` (checkpoint
-     atau CSV prediksi `record_id, epoch_idx, y_true, y_prob, split, model_id`) apabila sudah
-     tersedia, sehingga tinggal dijalankan ulang saat handoff Awi masuk.
+  4. Menggabungkan ringkasan handoff E2/E3 dari `05_results/training`, serta
+     auto-discovery checkpoint atau CSV prediksi E4 jika tersedia.
   5. Menghasilkan `05_results/eval/master_results.csv`, tabel ringkasan E1/E5/E6, gambar
      berkualitas publikasi (300 DPI), dan `04_models/experiments/E5/e5_handoff_marvel.json`.
 """
@@ -1230,7 +1229,9 @@ def main():
     # =======================================================================
     # 4. AUTO-DISCOVERY FOR E2, E3, E4 (if Awi has dropped checkpoints or CSVs)
     # =======================================================================
-    for exp_name in ["E2", "E3", "E4"]:
+    # E2/E3 are imported from their summaries below; E3 late fusion needs
+    # two branches and calibrated averaging, not standalone checkpoint inference.
+    for exp_name in ["E4"]:
         exp_dir = EXP_ROOT / exp_name
         if not exp_dir.exists():
             print(f"\n[{exp_name}] Belum ada folder {exp_dir.relative_to(ROOT)} (menunggu handoff Awi).")
@@ -1318,6 +1319,8 @@ def main():
     # 5. SAVE ALL TABLES & FIGURES
     # =======================================================================
     master_df = pd.DataFrame(master_rows)
+    from merge_awi_results import merge_awi_results
+    master_df = merge_awi_results(master_df)
     master_df.to_csv(RES_EVAL_DIR / "master_results.csv", index=False)
 
     rec_df = pd.DataFrame(rec_rows)
