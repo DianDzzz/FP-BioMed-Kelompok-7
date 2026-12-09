@@ -1,0 +1,20 @@
+# Core numerical & data processing
+numpy
+pandas
+
+# Biomedical signal preprocessing (ECG & SpO2 - PhysioNet UCDDB)
+wfdb
+neurokit2
+
+# Deep learning, evaluation & metrics
+torch
+scikit-learn
+
+# ONNX export, INT8 quantization & edge benchmarking
+onnx
+onnxruntime
+onnx-tool
+psutil
+
+# Visualization (training curves, ROC/CM, Bland-Altman, 300 DPI figures)
+matplotlib
