@@ -8,7 +8,7 @@ We compare a lightweight dual-branch CNN–BiLSTM (`DualBranchCnnLstm`, 188,196 
 
 ### 1. Set up the runtime and repository
 
-Use **Runtime → Change runtime type → L4 GPU** for training. The training runs used Google Colab with an NVIDIA L4. Verify the assigned accelerator with `!nvidia-smi`. For the benchmark, use the notebook's ONNX Runtime **CPUExecutionProvider**. Published latency and RAM measurements come from three simulated CPU profiles on a Colab host.
+Use **Runtime → Change runtime type → T4 GPU** for training. The training runs used Google Colab with an NVIDIA T4. Verify the assigned accelerator with `!nvidia-smi`. For the benchmark, use the notebook's ONNX Runtime **CPUExecutionProvider**. Published latency and RAM measurements come from three simulated CPU profiles on a Colab host.
 
 Run this setup cell in Colab. If the repository already exists in your Drive, skip the clone command.
 
